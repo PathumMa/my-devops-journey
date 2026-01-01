@@ -12,3 +12,8 @@ This repository documents my hands-on DevOps learning journey from beginner to p
 
 ## Started On
 - Date: 2026-01-01
+
+## Git Basics
+- Initialized a repository
+- Created first commit
+- Pushed to GitHub
